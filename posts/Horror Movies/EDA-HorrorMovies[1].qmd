@@ -1,5 +1,5 @@
 ---
-title: "EDA-HorrorMovies"
+title: "Horror Movies"
 author: "Shruthi Challa"
 editor: visual
 ---
