@@ -227,7 +227,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(2)</span></div><div class="category" data-category="YW5hbHlzaXM=">analysis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y29kZQ==">code <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bmV3cw==">news <span class="quarto-category-count">(2)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(3)</span></div><div class="category" data-category="YW5hbHlzaXM=">analysis <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Y29kZQ==">code <span class="quarto-category-count">(1)</span></div><div class="category" data-category="bmV3cw==">news <span class="quarto-category-count">(2)</span></div></div></div>
 <!-- main -->
 <main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
 
@@ -669,8 +669,8 @@ $ longitude                  &lt;dbl&gt; -97.941111, -98.581082, -2.916667, -96.
 
     <script>
 
-      function styleCell_e4dxw2ythi4ea64b4t9e(i, j, css_id) {
-          var table = document.getElementById("tinytable_e4dxw2ythi4ea64b4t9e");
+      function styleCell_xvykfbdjtgd8bdn1jbj4(i, j, css_id) {
+          var table = document.getElementById("tinytable_xvykfbdjtgd8bdn1jbj4");
           var cell = table.querySelector(`[data-row="${i}"][data-col="${j}"]`);
           if (cell) {
               console.log(`Styling cell at (${i}, ${j}) with class ${css_id}`);
@@ -679,8 +679,8 @@ $ longitude                  &lt;dbl&gt; -97.941111, -98.581082, -2.916667, -96.
               console.warn(`Cell at (${i}, ${j}) not found.`);
           }
       }
-      function spanCell_e4dxw2ythi4ea64b4t9e(i, j, rowspan, colspan) {
-        var table = document.getElementById("tinytable_e4dxw2ythi4ea64b4t9e");
+      function spanCell_xvykfbdjtgd8bdn1jbj4(i, j, rowspan, colspan) {
+        var table = document.getElementById("tinytable_xvykfbdjtgd8bdn1jbj4");
         const targetCell = table.querySelector(`[data-row="${i}"][data-col="${j}"]`);
         if (!targetCell) {
           console.warn(`Cell at (${i}, ${j}) not found.`);
@@ -711,15 +711,15 @@ $ longitude                  &lt;dbl&gt; -97.941111, -98.581082, -2.916667, -96.
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: '10', j: 5 }, { i: '10', j: 2 }, { i: '10', j: 0 }, { i: '10', j: 6 }, { i: '10', j: 4 }, { i: '10', j: 11 }, { i: '10', j: 3 }, { i: '10', j: 10 }, { i: '10', j: 8 }, { i: '10', j: 9 }, { i: '10', j: 7 }, { i: '10', j: 1 }, { i: '10', j: 12 },  ], css_id: 'tinytable_css_huopka97opwgmse31j7e',}, 
-          { positions: [ { i: '6', j: 4 }, { i: '3', j: 0 }, { i: '3', j: 1 }, { i: '2', j: 0 }, { i: '5', j: 0 }, { i: '7', j: 1 }, { i: '6', j: 0 }, { i: '5', j: 1 }, { i: '6', j: 5 }, { i: '9', j: 0 }, { i: '1', j: 2 }, { i: '7', j: 0 }, { i: '3', j: 2 }, { i: '2', j: 1 }, { i: '5', j: 2 }, { i: '6', j: 2 }, { i: '7', j: 2 }, { i: '6', j: 1 }, { i: '9', j: 2 }, { i: '6', j: 6 }, { i: '9', j: 1 }, { i: '1', j: 3 }, { i: '2', j: 3 }, { i: '3', j: 3 }, { i: '2', j: 2 }, { i: '5', j: 3 }, { i: '6', j: 3 }, { i: '7', j: 3 }, { i: '1', j: 0 }, { i: '9', j: 3 }, { i: '6', j: 7 }, { i: '4', j: 0 }, { i: '1', j: 4 }, { i: '2', j: 4 }, { i: '3', j: 4 }, { i: '8', j: 0 }, { i: '5', j: 4 }, { i: '2', j: 8 }, { i: '7', j: 4 }, { i: '1', j: 1 }, { i: '9', j: 4 }, { i: '6', j: 8 }, { i: '4', j: 1 }, { i: '1', j: 5 }, { i: '2', j: 5 }, { i: '3', j: 5 }, { i: '8', j: 1 }, { i: '5', j: 5 }, { i: '2', j: 9 }, { i: '7', j: 5 }, { i: '8', j: 5 }, { i: '9', j: 5 }, { i: '6', j: 9 }, { i: '4', j: 2 }, { i: '1', j: 6 }, { i: '2', j: 6 }, { i: '3', j: 6 }, { i: '8', j: 2 }, { i: '5', j: 6 }, { i: '2', j: 10 }, { i: '7', j: 6 }, { i: '8', j: 6 }, { i: '9', j: 6 }, { i: '6', j: 10 }, { i: '4', j: 3 }, { i: '1', j: 7 }, { i: '2', j: 7 }, { i: '3', j: 7 }, { i: '8', j: 3 }, { i: '5', j: 7 }, { i: '2', j: 11 }, { i: '7', j: 7 }, { i: '8', j: 7 }, { i: '9', j: 7 }, { i: '6', j: 11 }, { i: '4', j: 4 }, { i: '1', j: 8 }, { i: '9', j: 11 }, { i: '3', j: 8 }, { i: '8', j: 4 }, { i: '5', j: 8 }, { i: '2', j: 12 }, { i: '7', j: 8 }, { i: '8', j: 8 }, { i: '9', j: 8 }, { i: '6', j: 12 }, { i: '4', j: 5 }, { i: '1', j: 9 }, { i: '9', j: 12 }, { i: '3', j: 9 }, { i: '4', j: 9 }, { i: '5', j: 9 }, { i: '8', j: 10 }, { i: '7', j: 9 }, { i: '8', j: 9 }, { i: '9', j: 9 }, { i: '1', j: 11 }, { i: '4', j: 6 }, { i: '1', j: 10 }, { i: '4', j: 11 }, { i: '3', j: 10 }, { i: '4', j: 10 }, { i: '5', j: 10 }, { i: '8', j: 11 }, { i: '7', j: 10 }, { i: '3', j: 12 }, { i: '9', j: 10 }, { i: '1', j: 12 }, { i: '4', j: 7 }, { i: '5', j: 11 }, { i: '4', j: 12 }, { i: '3', j: 11 }, { i: '5', j: 12 }, { i: '8', j: 12 }, { i: '7', j: 11 }, { i: '7', j: 12 }, { i: '4', j: 8 },  ], css_id: 'tinytable_css_i4u221qkjt46edlb3aiz',}, 
-          { positions: [ { i: '0', j: 0 }, { i: '0', j: 11 }, { i: '0', j: 5 }, { i: '0', j: 3 }, { i: '0', j: 4 }, { i: '0', j: 2 }, { i: '0', j: 9 }, { i: '0', j: 1 }, { i: '0', j: 8 }, { i: '0', j: 6 }, { i: '0', j: 12 }, { i: '0', j: 10 }, { i: '0', j: 7 },  ], css_id: 'tinytable_css_pcy1m4l96xzijgnqd26o',}, 
+          { positions: [ { i: '10', j: 5 }, { i: '10', j: 2 }, { i: '10', j: 0 }, { i: '10', j: 6 }, { i: '10', j: 4 }, { i: '10', j: 11 }, { i: '10', j: 3 }, { i: '10', j: 10 }, { i: '10', j: 8 }, { i: '10', j: 9 }, { i: '10', j: 7 }, { i: '10', j: 1 }, { i: '10', j: 12 },  ], css_id: 'tinytable_css_odfwqpqu2741wzeq3h61',}, 
+          { positions: [ { i: '6', j: 4 }, { i: '3', j: 0 }, { i: '3', j: 1 }, { i: '2', j: 0 }, { i: '5', j: 0 }, { i: '7', j: 1 }, { i: '6', j: 0 }, { i: '5', j: 1 }, { i: '6', j: 5 }, { i: '9', j: 0 }, { i: '1', j: 2 }, { i: '7', j: 0 }, { i: '3', j: 2 }, { i: '2', j: 1 }, { i: '5', j: 2 }, { i: '6', j: 2 }, { i: '7', j: 2 }, { i: '6', j: 1 }, { i: '9', j: 2 }, { i: '6', j: 6 }, { i: '9', j: 1 }, { i: '1', j: 3 }, { i: '2', j: 3 }, { i: '3', j: 3 }, { i: '2', j: 2 }, { i: '5', j: 3 }, { i: '6', j: 3 }, { i: '7', j: 3 }, { i: '1', j: 0 }, { i: '9', j: 3 }, { i: '6', j: 7 }, { i: '4', j: 0 }, { i: '1', j: 4 }, { i: '2', j: 4 }, { i: '3', j: 4 }, { i: '8', j: 0 }, { i: '5', j: 4 }, { i: '2', j: 8 }, { i: '7', j: 4 }, { i: '1', j: 1 }, { i: '9', j: 4 }, { i: '6', j: 8 }, { i: '4', j: 1 }, { i: '1', j: 5 }, { i: '2', j: 5 }, { i: '3', j: 5 }, { i: '8', j: 1 }, { i: '5', j: 5 }, { i: '2', j: 9 }, { i: '7', j: 5 }, { i: '8', j: 5 }, { i: '9', j: 5 }, { i: '6', j: 9 }, { i: '4', j: 2 }, { i: '1', j: 6 }, { i: '2', j: 6 }, { i: '3', j: 6 }, { i: '8', j: 2 }, { i: '5', j: 6 }, { i: '2', j: 10 }, { i: '7', j: 6 }, { i: '8', j: 6 }, { i: '9', j: 6 }, { i: '6', j: 10 }, { i: '4', j: 3 }, { i: '1', j: 7 }, { i: '2', j: 7 }, { i: '3', j: 7 }, { i: '8', j: 3 }, { i: '5', j: 7 }, { i: '2', j: 11 }, { i: '7', j: 7 }, { i: '8', j: 7 }, { i: '9', j: 7 }, { i: '6', j: 11 }, { i: '4', j: 4 }, { i: '1', j: 8 }, { i: '9', j: 11 }, { i: '3', j: 8 }, { i: '8', j: 4 }, { i: '5', j: 8 }, { i: '2', j: 12 }, { i: '7', j: 8 }, { i: '8', j: 8 }, { i: '9', j: 8 }, { i: '6', j: 12 }, { i: '4', j: 5 }, { i: '1', j: 9 }, { i: '9', j: 12 }, { i: '3', j: 9 }, { i: '4', j: 9 }, { i: '5', j: 9 }, { i: '8', j: 10 }, { i: '7', j: 9 }, { i: '8', j: 9 }, { i: '9', j: 9 }, { i: '1', j: 11 }, { i: '4', j: 6 }, { i: '1', j: 10 }, { i: '4', j: 11 }, { i: '3', j: 10 }, { i: '4', j: 10 }, { i: '5', j: 10 }, { i: '8', j: 11 }, { i: '7', j: 10 }, { i: '3', j: 12 }, { i: '9', j: 10 }, { i: '1', j: 12 }, { i: '4', j: 7 }, { i: '5', j: 11 }, { i: '4', j: 12 }, { i: '3', j: 11 }, { i: '5', j: 12 }, { i: '8', j: 12 }, { i: '7', j: 11 }, { i: '7', j: 12 }, { i: '4', j: 8 },  ], css_id: 'tinytable_css_zmbw3navja39f69tzoyh',}, 
+          { positions: [ { i: '0', j: 0 }, { i: '0', j: 11 }, { i: '0', j: 5 }, { i: '0', j: 3 }, { i: '0', j: 4 }, { i: '0', j: 2 }, { i: '0', j: 9 }, { i: '0', j: 1 }, { i: '0', j: 8 }, { i: '0', j: 6 }, { i: '0', j: 12 }, { i: '0', j: 10 }, { i: '0', j: 7 },  ], css_id: 'tinytable_css_p0tdc7mlc6suzkaqqjx1',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  styleCell_e4dxw2ythi4ea64b4t9e(cell.i, cell.j, group.css_id);
+                  styleCell_xvykfbdjtgd8bdn1jbj4(cell.i, cell.j, group.css_id);
               });
           });
       });
@@ -727,12 +727,12 @@ $ longitude                  &lt;dbl&gt; -97.941111, -98.581082, -2.916667, -96.
 
     <style>
       /* tinytable css entries after */
-      .table td.tinytable_css_huopka97opwgmse31j7e, .table th.tinytable_css_huopka97opwgmse31j7e { font-size: 0.8em; border-bottom: solid #d3d8dc 0.1em; }
-      .table td.tinytable_css_i4u221qkjt46edlb3aiz, .table th.tinytable_css_i4u221qkjt46edlb3aiz { font-size: 0.8em; }
-      .table td.tinytable_css_pcy1m4l96xzijgnqd26o, .table th.tinytable_css_pcy1m4l96xzijgnqd26o { font-size: 0.8em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; }
+      .table td.tinytable_css_odfwqpqu2741wzeq3h61, .table th.tinytable_css_odfwqpqu2741wzeq3h61 { font-size: 0.8em; border-bottom: solid #d3d8dc 0.1em; }
+      .table td.tinytable_css_zmbw3navja39f69tzoyh, .table th.tinytable_css_zmbw3navja39f69tzoyh { font-size: 0.8em; }
+      .table td.tinytable_css_p0tdc7mlc6suzkaqqjx1, .table th.tinytable_css_p0tdc7mlc6suzkaqqjx1 { font-size: 0.8em; border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; }
     </style>
     <div class="container">
-      <table class="table table-hover table-striped table-condensed" id="tinytable_e4dxw2ythi4ea64b4t9e" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="table table-hover table-striped table-condensed" id="tinytable_xvykfbdjtgd8bdn1jbj4" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         <thead>
         </thead><caption>UFO Sightings</caption>
               <tbody><tr>
@@ -940,8 +940,8 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
 
     <script>
 
-      function styleCell_jd57b6njih88wb7hyfmm(i, j, css_id) {
-          var table = document.getElementById("tinytable_jd57b6njih88wb7hyfmm");
+      function styleCell_t973btw2u5i0bdknkfcy(i, j, css_id) {
+          var table = document.getElementById("tinytable_t973btw2u5i0bdknkfcy");
           var cell = table.querySelector(`[data-row="${i}"][data-col="${j}"]`);
           if (cell) {
               console.log(`Styling cell at (${i}, ${j}) with class ${css_id}`);
@@ -950,8 +950,8 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
               console.warn(`Cell at (${i}, ${j}) not found.`);
           }
       }
-      function spanCell_jd57b6njih88wb7hyfmm(i, j, rowspan, colspan) {
-        var table = document.getElementById("tinytable_jd57b6njih88wb7hyfmm");
+      function spanCell_t973btw2u5i0bdknkfcy(i, j, rowspan, colspan) {
+        var table = document.getElementById("tinytable_t973btw2u5i0bdknkfcy");
         const targetCell = table.querySelector(`[data-row="${i}"][data-col="${j}"]`);
         if (!targetCell) {
           console.warn(`Cell at (${i}, ${j}) not found.`);
@@ -982,14 +982,14 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: '28', j: 0 }, { i: '28', j: 1 },  ], css_id: 'tinytable_css_txe2qh533me46m0g8hjp',}, 
-          { positions: [ { i: '0', j: 0 }, { i: '0', j: 1 },  ], css_id: 'tinytable_css_pudb48w3z4nqz8u8ggoe',}, 
+          { positions: [ { i: '28', j: 0 }, { i: '28', j: 1 },  ], css_id: 'tinytable_css_4shvaq0ubjpf9mpv8zv4',}, 
+          { positions: [ { i: '0', j: 0 }, { i: '0', j: 1 },  ], css_id: 'tinytable_css_701tx5ftdmhih27b7u7i',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  styleCell_jd57b6njih88wb7hyfmm(cell.i, cell.j, group.css_id);
+                  styleCell_t973btw2u5i0bdknkfcy(cell.i, cell.j, group.css_id);
               });
           });
       });
@@ -997,11 +997,11 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
 
     <style>
       /* tinytable css entries after */
-      .table td.tinytable_css_txe2qh533me46m0g8hjp, .table th.tinytable_css_txe2qh533me46m0g8hjp { border-bottom: solid #d3d8dc 0.1em; }
-      .table td.tinytable_css_pudb48w3z4nqz8u8ggoe, .table th.tinytable_css_pudb48w3z4nqz8u8ggoe { border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; }
+      .table td.tinytable_css_4shvaq0ubjpf9mpv8zv4, .table th.tinytable_css_4shvaq0ubjpf9mpv8zv4 { border-bottom: solid #d3d8dc 0.1em; }
+      .table td.tinytable_css_701tx5ftdmhih27b7u7i, .table th.tinytable_css_701tx5ftdmhih27b7u7i { border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; }
     </style>
     <div class="container">
-      <table class="table table-borderless" id="tinytable_jd57b6njih88wb7hyfmm" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="table table-borderless" id="tinytable_t973btw2u5i0bdknkfcy" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         <thead>
         
               <tr>
@@ -1139,8 +1139,8 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
 
     <script>
 
-      function styleCell_qcaffv4020ybfnwyp6ji(i, j, css_id) {
-          var table = document.getElementById("tinytable_qcaffv4020ybfnwyp6ji");
+      function styleCell_ovbn1lqadfjcongosvxz(i, j, css_id) {
+          var table = document.getElementById("tinytable_ovbn1lqadfjcongosvxz");
           var cell = table.querySelector(`[data-row="${i}"][data-col="${j}"]`);
           if (cell) {
               console.log(`Styling cell at (${i}, ${j}) with class ${css_id}`);
@@ -1149,8 +1149,8 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
               console.warn(`Cell at (${i}, ${j}) not found.`);
           }
       }
-      function spanCell_qcaffv4020ybfnwyp6ji(i, j, rowspan, colspan) {
-        var table = document.getElementById("tinytable_qcaffv4020ybfnwyp6ji");
+      function spanCell_ovbn1lqadfjcongosvxz(i, j, rowspan, colspan) {
+        var table = document.getElementById("tinytable_ovbn1lqadfjcongosvxz");
         const targetCell = table.querySelector(`[data-row="${i}"][data-col="${j}"]`);
         if (!targetCell) {
           console.warn(`Cell at (${i}, ${j}) not found.`);
@@ -1181,14 +1181,14 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: '1196', j: 0 }, { i: '1196', j: 1 }, { i: '1196', j: 2 },  ], css_id: 'tinytable_css_zanw4m8ymacx6otoc3vz',}, 
-          { positions: [ { i: '0', j: 0 }, { i: '0', j: 1 }, { i: '0', j: 2 },  ], css_id: 'tinytable_css_5x0qf1xmxucxo7g1ab24',}, 
+          { positions: [ { i: '1196', j: 0 }, { i: '1196', j: 1 }, { i: '1196', j: 2 },  ], css_id: 'tinytable_css_twwlthb2p54ayn6gm7qg',}, 
+          { positions: [ { i: '0', j: 0 }, { i: '0', j: 1 }, { i: '0', j: 2 },  ], css_id: 'tinytable_css_g7rlztjy1uh50tnlr9q2',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  styleCell_qcaffv4020ybfnwyp6ji(cell.i, cell.j, group.css_id);
+                  styleCell_ovbn1lqadfjcongosvxz(cell.i, cell.j, group.css_id);
               });
           });
       });
@@ -1196,11 +1196,11 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
 
     <style>
       /* tinytable css entries after */
-      .table td.tinytable_css_zanw4m8ymacx6otoc3vz, .table th.tinytable_css_zanw4m8ymacx6otoc3vz { border-bottom: solid #d3d8dc 0.1em; }
-      .table td.tinytable_css_5x0qf1xmxucxo7g1ab24, .table th.tinytable_css_5x0qf1xmxucxo7g1ab24 { border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; }
+      .table td.tinytable_css_twwlthb2p54ayn6gm7qg, .table th.tinytable_css_twwlthb2p54ayn6gm7qg { border-bottom: solid #d3d8dc 0.1em; }
+      .table td.tinytable_css_g7rlztjy1uh50tnlr9q2, .table th.tinytable_css_g7rlztjy1uh50tnlr9q2 { border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; }
     </style>
     <div class="container">
-      <table class="table table-borderless" id="tinytable_qcaffv4020ybfnwyp6ji" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="table table-borderless" id="tinytable_ovbn1lqadfjcongosvxz" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         <thead>
         
               <tr>
@@ -7207,8 +7207,8 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
 
     <script>
 
-      function styleCell_ymcp0b5vwo0bdum64h4i(i, j, css_id) {
-          var table = document.getElementById("tinytable_ymcp0b5vwo0bdum64h4i");
+      function styleCell_n7i0w6y97nx57cm1fqap(i, j, css_id) {
+          var table = document.getElementById("tinytable_n7i0w6y97nx57cm1fqap");
           var cell = table.querySelector(`[data-row="${i}"][data-col="${j}"]`);
           if (cell) {
               console.log(`Styling cell at (${i}, ${j}) with class ${css_id}`);
@@ -7217,8 +7217,8 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
               console.warn(`Cell at (${i}, ${j}) not found.`);
           }
       }
-      function spanCell_ymcp0b5vwo0bdum64h4i(i, j, rowspan, colspan) {
-        var table = document.getElementById("tinytable_ymcp0b5vwo0bdum64h4i");
+      function spanCell_n7i0w6y97nx57cm1fqap(i, j, rowspan, colspan) {
+        var table = document.getElementById("tinytable_n7i0w6y97nx57cm1fqap");
         const targetCell = table.querySelector(`[data-row="${i}"][data-col="${j}"]`);
         if (!targetCell) {
           console.warn(`Cell at (${i}, ${j}) not found.`);
@@ -7249,14 +7249,14 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
       window.addEventListener('load', function () {
           var cellsToStyle = [
             // tinytable style arrays after
-          { positions: [ { i: '62', j: 0 }, { i: '62', j: 1 }, { i: '62', j: 2 },  ], css_id: 'tinytable_css_jkb60g1x529p9mduevm9',}, 
-          { positions: [ { i: '0', j: 0 }, { i: '0', j: 1 }, { i: '0', j: 2 },  ], css_id: 'tinytable_css_lj0esgorb6neyzgp63on',}, 
+          { positions: [ { i: '62', j: 0 }, { i: '62', j: 1 }, { i: '62', j: 2 },  ], css_id: 'tinytable_css_4nskl10zm16dn1cvek8b',}, 
+          { positions: [ { i: '0', j: 0 }, { i: '0', j: 1 }, { i: '0', j: 2 },  ], css_id: 'tinytable_css_j121azexqi0zf927nfei',}, 
           ];
 
           // Loop over the arrays to style the cells
           cellsToStyle.forEach(function (group) {
               group.positions.forEach(function (cell) {
-                  styleCell_ymcp0b5vwo0bdum64h4i(cell.i, cell.j, group.css_id);
+                  styleCell_n7i0w6y97nx57cm1fqap(cell.i, cell.j, group.css_id);
               });
           });
       });
@@ -7264,11 +7264,11 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
 
     <style>
       /* tinytable css entries after */
-      .table td.tinytable_css_jkb60g1x529p9mduevm9, .table th.tinytable_css_jkb60g1x529p9mduevm9 { border-bottom: solid #d3d8dc 0.1em; }
-      .table td.tinytable_css_lj0esgorb6neyzgp63on, .table th.tinytable_css_lj0esgorb6neyzgp63on { border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; }
+      .table td.tinytable_css_4nskl10zm16dn1cvek8b, .table th.tinytable_css_4nskl10zm16dn1cvek8b { border-bottom: solid #d3d8dc 0.1em; }
+      .table td.tinytable_css_j121azexqi0zf927nfei, .table th.tinytable_css_j121azexqi0zf927nfei { border-top: solid #d3d8dc 0.1em; border-bottom: solid #d3d8dc 0.05em; }
     </style>
     <div class="container">
-      <table class="table table-borderless" id="tinytable_ymcp0b5vwo0bdum64h4i" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
+      <table class="table table-borderless" id="tinytable_n7i0w6y97nx57cm1fqap" style="width: auto; margin-left: auto; margin-right: auto;" data-quarto-disable-processing="true">
         <thead>
         
               <tr>
@@ -7743,7 +7743,26 @@ $ longitude        &lt;dbl&gt; -97.94111, -96.64583, -157.80361, -82.18889, -73.
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="bmV3cyUyQ2NvZGUlMkNhbmFseXNpcw==" data-listing-date-sort="1758997800000" data-listing-file-modified-sort="1759076392924" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="9">
+<div class="quarto-post image-right" data-index="0" data-listing-file-modified-sort="1759081224050" data-listing-reading-time-sort="6" data-listing-word-count-sort="1163">
+<div class="thumbnail"><a href="./posts/UFO_Sightings_5.html" class="no-external">
+
+<p class="card-img-top"><img src="posts\UFO_Sightings_5_files\figure-html\show missing data-1.png"  class="thumbnail-image card-img"/></p>
+
+</a></div>
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./posts/UFO_Sightings_5.html" class="no-external">Assignment 1</a>
+</h3>
+<div class="delink listing-description"><a href="./posts/UFO_Sightings_5.html" class="no-external">
+<u><strong>Set Up</strong></u>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./posts/UFO_Sightings_5.html" class="no-external">
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="bmV3cyUyQ2NvZGUlMkNhbmFseXNpcw==" data-listing-date-sort="1758997800000" data-listing-file-modified-sort="1759076392924" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="9">
 <div class="thumbnail"><a href="./posts/post-with-code/index.html" class="no-external">
 
 <img loading="lazy" src="./posts/post-with-code/image.jpg" class="thumbnail-image">
@@ -7777,7 +7796,7 @@ Harlow Malloc
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="bmV3cw==" data-listing-date-sort="1758738600000" data-listing-file-modified-sort="1759076392919" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="32">
+<div class="quarto-post image-right" data-index="2" data-categories="bmV3cw==" data-listing-date-sort="1758738600000" data-listing-file-modified-sort="1759076392919" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="32">
 <div class="thumbnail"><a href="./posts/welcome/index.html" class="no-external">
 
 <p class="card-img-top"><img src="posts\welcome\thumbnail.jpg"  class="thumbnail-image card-img"/></p>
